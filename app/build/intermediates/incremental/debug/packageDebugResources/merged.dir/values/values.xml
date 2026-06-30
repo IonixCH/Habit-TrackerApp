@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_coral">#FF6F59</color>
+    <color name="brand_indigo">#4F5BD5</color>
+    <color name="brand_indigo_dark">#3A45B0</color>
+    <color name="brand_mustard">#F2B84B</color>
+    <color name="card_light">#FFFFFF</color>
+    <color name="surface_light">#F7F6F2</color>
+    <color name="text_dark">#1C1B2E</color>
+    <color name="text_muted_light">#6A6878</color>
+    <string name="app_name">Habit Tracker</string>
+    <string name="delete_busy_block">Hapus jam sibuk</string>
+    <string name="delete_habit">Hapus habit</string>
+    <style name="AppTheme" parent="Base.AppTheme"/>
+    <style name="Base.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/brand_indigo</item>
+    <item name="colorPrimaryVariant">@color/brand_indigo_dark</item>
+    <item name="colorSecondary">@color/brand_mustard</item>
+    <item name="colorOnPrimary">@android:color/white</item>
+    <item name="android:windowBackground">@color/surface_light</item>
+    <item name="android:textColorPrimary">@color/text_dark</item>
+    <item name="android:textColorSecondary">@color/text_muted_light</item>
+    <item name="android:statusBarColor">@color/brand_indigo</item>
+  </style>
+</resources>

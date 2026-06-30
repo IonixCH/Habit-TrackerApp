@@ -1,0 +1,32 @@
+com.lunaloui.habittracker.app-annotation-experimental-1.3.0-0 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/0d1abe8ec74625efa1b39a649c58b22f/transformed/annotation-experimental-1.3.0/res
+com.lunaloui.habittracker.app-emoji2-1.2.0-1 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/res
+com.lunaloui.habittracker.app-material-1.9.0-2 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/2a65be0efb63248ccff89d8eae89dac4/transformed/material-1.9.0/res
+com.lunaloui.habittracker.app-lifecycle-livedata-core-2.5.1-3 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/2cfcb87fab64d0bd1369e4702da54593/transformed/lifecycle-livedata-core-2.5.1/res
+com.lunaloui.habittracker.app-lifecycle-viewmodel-2.5.1-4 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/3ba7669cbcfcf81218e0ef6a6667ba8c/transformed/lifecycle-viewmodel-2.5.1/res
+com.lunaloui.habittracker.app-lifecycle-runtime-2.5.1-5 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/3f14bae9510c508ee8e4a2dee0f88b0d/transformed/lifecycle-runtime-2.5.1/res
+com.lunaloui.habittracker.app-appcompat-1.6.1-6 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4001c088b0b7a4ce89d4ad66bc964ef2/transformed/appcompat-1.6.1/res
+com.lunaloui.habittracker.app-appcompat-resources-1.6.1-7 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/410ae86de4e4ae9bbc5d7bf0c7d596c8/transformed/appcompat-resources-1.6.1/res
+com.lunaloui.habittracker.app-core-1.9.0-8 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/res
+com.lunaloui.habittracker.app-recyclerview-1.3.2-9 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4eb9addcfee2daf3a77ddf2ab80da68b/transformed/recyclerview-1.3.2/res
+com.lunaloui.habittracker.app-cardview-1.0.0-10 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/5c68a2a9038932b533a0fea7a64b540e/transformed/cardview-1.0.0/res
+com.lunaloui.habittracker.app-activity-1.6.0-11 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/5e32adbbe7199ffdbdc35887ac46c0ab/transformed/activity-1.6.0/res
+com.lunaloui.habittracker.app-logsender-12 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/res
+com.lunaloui.habittracker.app-transition-1.2.0-13 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/76bb9c9d0fefed8d7b6f5053a78e46ea/transformed/transition-1.2.0/res
+com.lunaloui.habittracker.app-lifecycle-viewmodel-savedstate-2.5.1-14 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/7ced12fe461747b769aad355a62ca628/transformed/lifecycle-viewmodel-savedstate-2.5.1/res
+com.lunaloui.habittracker.app-lifecycle-process-2.4.1-15 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/91a184c88c3cefb6db1fe2028747c644/transformed/lifecycle-process-2.4.1/res
+com.lunaloui.habittracker.app-savedstate-1.2.0-16 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/933fab385fc4f08dd277001d0441c004/transformed/savedstate-1.2.0/res
+com.lunaloui.habittracker.app-drawerlayout-1.1.1-17 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/a41438ac73f8753ec8d47cb7ea63173c/transformed/drawerlayout-1.1.1/res
+com.lunaloui.habittracker.app-emoji2-views-helper-1.2.0-18 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/adf974e94b5d5ce181360f1d52bd26bc/transformed/emoji2-views-helper-1.2.0/res
+com.lunaloui.habittracker.app-customview-poolingcontainer-1.0.0-19 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/c5d62cab82e69f1e7ae3c502dbf17fd2/transformed/customview-poolingcontainer-1.0.0/res
+com.lunaloui.habittracker.app-fragment-1.3.6-20 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/c89f65f3b156093cbba0108ed4310cd0/transformed/fragment-1.3.6/res
+com.lunaloui.habittracker.app-constraintlayout-2.1.4-21 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/d99f344c8f5b5572b5afe30fc15c6c71/transformed/constraintlayout-2.1.4/res
+com.lunaloui.habittracker.app-coordinatorlayout-1.1.0-22 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/e05f35455d1751b26ac3c63081465501/transformed/coordinatorlayout-1.1.0/res
+com.lunaloui.habittracker.app-startup-runtime-1.1.1-23 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/e73f5716a39a054e718851b6b7bc149e/transformed/startup-runtime-1.1.1/res
+com.lunaloui.habittracker.app-viewpager2-1.1.0-beta02-24 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/f7f0496b41070f1c1e01be7176e72bec/transformed/viewpager2-1.1.0-beta02/res
+com.lunaloui.habittracker.app-core-ktx-1.8.0-25 /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/fbc1b75f80dd10dfbefd884f888502d1/transformed/core-ktx-1.8.0/res
+com.lunaloui.habittracker.app-resValues-26 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/build/generated/res/resValues/debug
+com.lunaloui.habittracker.app-packageDebugResources-27 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.lunaloui.habittracker.app-packageDebugResources-28 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.lunaloui.habittracker.app-debug-29 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.lunaloui.habittracker.app-debug-30 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/debug/res
+com.lunaloui.habittracker.app-main-31 /storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/res

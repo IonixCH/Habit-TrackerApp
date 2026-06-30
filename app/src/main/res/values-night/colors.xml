@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_indigo">#6E7AF2</color>
+    <color name="brand_indigo_dark">#4F5BD5</color>
+    <color name="brand_mustard">#F2B84B</color>
+    <color name="brand_coral">#FF8A75</color>
+    <color name="surface_light">#14141F</color>
+    <color name="card_light">#1E1E2E</color>
+    <color name="text_dark">#EDEAFE</color>
+    <color name="text_muted_light">#A6A3BC</color>
+</resources>

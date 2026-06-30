@@ -1,0 +1,121 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.lunaloui.habittracker"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="36" />
+10
+11    <queries>
+11-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:23:5-25:15
+12        <package android:name="com.itsaky.androidide" />
+12-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:24:9-57
+12-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:24:18-54
+13    </queries>
+14
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:27:5-67
+15-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:27:22-64
+16    <uses-permission android:name="com.itsaky.androidide.permission.BIND_LOG_SERVICE" />
+16-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:28:5-89
+16-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:28:22-86
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:29:5-77
+17-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:29:22-74
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+18-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:30:5-87
+18-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:30:22-84
+19
+20    <permission
+20-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+21        android:name="com.lunaloui.habittracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.lunaloui.habittracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:6:5-23:19
+27        android:allowBackup="true"
+27-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:7:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.9.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/4cb9eb85ffe015a6aabdfb45b0d4d7d8/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:icon="@mipmap/ic_launcher"
+31-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:8:9-43
+32        android:label="@string/app_name"
+32-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:10:9-41
+33        android:roundIcon="@mipmap/ic_launcher"
+33-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:9:9-48
+34        android:supportsRtl="true"
+34-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:11:9-35
+35        android:theme="@style/AppTheme" >
+35-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:12:9-40
+36        <activity
+36-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:13:9-22:20
+37            android:name="com.lunaloui.habittracker.MainActivity"
+37-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:14:13-40
+38            android:exported="true" >
+38-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:15:13-36
+39            <intent-filter>
+39-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:16:13-21:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:17:17-18:65
+40-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:18:21-62
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:19:17-20:71
+42-->/storage/emulated/0/CodeOnTheGoProjects/Habit Tracker/app/src/main/AndroidManifest.xml:20:21-68
+43            </intent-filter>
+44        </activity>
+45
+46        <provider
+46-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:33:9-37:40
+47            android:name="com.itsaky.androidide.logsender.utils.LogSenderInstaller"
+47-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:34:13-84
+48            android:authorities="com.lunaloui.habittracker.logsender-installer"
+48-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:35:13-71
+49            android:enabled="@bool/logsender_enabled"
+49-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:36:13-54
+50            android:exported="false" />
+50-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:37:13-37
+51
+52        <service
+52-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:39:9-42:56
+53            android:name="com.itsaky.androidide.logsender.LogSenderService"
+53-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:40:13-76
+54            android:exported="false"
+54-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:41:13-37
+55            android:foregroundServiceType="dataSync" />
+55-->[logsender.aar] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/68dc16de50c3ab3ed8f4c59152a0939f/transformed/logsender/AndroidManifest.xml:42:13-53
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+59            android:authorities="com.lunaloui.habittracker.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.2.0] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/25561ee3817782a622b85d450cf40bfe/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/91a184c88c3cefb6db1fe2028747c644/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/91a184c88c3cefb6db1fe2028747c644/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] /data/data/com.itsaky.androidide/files/home/.gradle/caches/8.14.3/transforms/91a184c88c3cefb6db1fe2028747c644/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+67        </provider>
+68    </application>
+69
+70</manifest>

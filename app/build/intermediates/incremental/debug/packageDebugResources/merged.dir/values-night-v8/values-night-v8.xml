@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_coral">#FF8A75</color>
+    <color name="brand_indigo">#6E7AF2</color>
+    <color name="brand_indigo_dark">#4F5BD5</color>
+    <color name="brand_mustard">#F2B84B</color>
+    <color name="card_light">#1E1E2E</color>
+    <color name="surface_light">#14141F</color>
+    <color name="text_dark">#EDEAFE</color>
+    <color name="text_muted_light">#A6A3BC</color>
+    <style name="AppTheme" parent="Base.AppTheme"/>
+    <style name="Base.AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/brand_indigo</item>
+    <item name="colorPrimaryVariant">@color/brand_indigo_dark</item>
+    <item name="colorSecondary">@color/brand_mustard</item>
+    <item name="colorOnPrimary">@android:color/white</item>
+    <item name="android:windowBackground">@color/surface_light</item>
+    <item name="android:textColorPrimary">@color/text_dark</item>
+    <item name="android:textColorSecondary">@color/text_muted_light</item>
+    <item name="android:statusBarColor">@color/brand_indigo</item>
+  </style>
+</resources>
